@@ -1,0 +1,41 @@
+export const colors = {
+  light: {
+    background: '#f2f2f7',
+    surface: '#ffffff',
+    text: '#000000',
+    textSecondary: '#8e8e93',
+    separator: '#c8c7cc',
+    accent: '#0A84FF',
+    destructive: '#FF3B30',
+    success: '#34C759',
+    warning: '#FF9500',
+    tabBar: '#fafafa',
+    searchBar: '#e3e3e8',
+    searchBarBg: '#f2f2f7',
+    bubbleMe: '#E1FDB1',
+    bubbleOther: '#ffffff',
+    bubbleMeText: '#000000',
+    bubbleOtherText: '#000000',
+  },
+  dark: {
+    background: '#000000',
+    surface: '#1c1c1e',
+    text: '#ffffff',
+    textSecondary: '#8e8e93',
+    separator: '#38383a',
+    accent: '#0A84FF',
+    destructive: '#FF453A',
+    success: '#32D74B',
+    warning: '#FF9F0A',
+    tabBar: '#1c1c1e',
+    searchBar: '#2c2c2e',
+    searchBarBg: '#000000',
+    bubbleMe: '#3A3A3C',
+    bubbleOther: '#262628',
+    bubbleMeText: '#ffffff',
+    bubbleOtherText: '#ffffff',
+  },
+};
+
+export type ThemeType = 'light' | 'dark';
+export type Colors = typeof colors.light;
